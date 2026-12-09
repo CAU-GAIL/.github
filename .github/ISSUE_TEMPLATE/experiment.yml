@@ -1,0 +1,61 @@
+name: 🧪 실험
+description: 실험 계획과 결과를 기록합니다.
+title: "[Exp] "
+labels: ["type:experiment"]
+body:
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: 가설
+      description: 이 실험으로 확인하려는 것
+      placeholder: "예: 방향×크기 토큰 action 이 L1 회귀보다 pick 성공률이 높다."
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: 설정 - 데이터
+      description: 데이터셋, 분할, 전처리, 에피소드 수 등
+    validations:
+      required: true
+  - type: textarea
+    id: model
+    attributes:
+      label: 설정 - 모델
+      description: 모델 구조, 백본, 체크포인트, 코드 커밋/브랜치
+    validations:
+      required: true
+  - type: textarea
+    id: hparams
+    attributes:
+      label: 설정 - 하이퍼파라미터
+      description: 학습률, 배치 크기, 스텝 수, 시드 등 (YAML 권장)
+      render: yaml
+  - type: textarea
+    id: metrics
+    attributes:
+      label: 평가 지표
+      description: "무엇을 어떻게 측정하는지 (예: 성공률 / 20 trials, PSNR·SSIM·LPIPS)"
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: 결과
+      description: 실험 후 채워 주세요. 표·그래프·W&B 링크 등
+  - type: textarea
+    id: conclusion
+    attributes:
+      label: 결론
+      description: 가설이 맞았는지, 다음 단계는 무엇인지
+  - type: dropdown
+    id: area
+    attributes:
+      label: 영역
+      multiple: true
+      options:
+        - robot-arm
+        - vision
+        - vlm
+        - 3dgs
+        - 기타

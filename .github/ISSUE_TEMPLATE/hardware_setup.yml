@@ -1,0 +1,53 @@
+name: 🔧 하드웨어 셋업
+description: 장비 설치·캘리브레이션 작업을 기록합니다.
+title: "[HW] "
+labels: ["type:hardware"]
+body:
+  - type: textarea
+    id: equipment
+    attributes:
+      label: 장비
+      description: 장비 이름, 모델, 펌웨어, 연결 방식, 설치 PC
+      placeholder: |
+        - 로봇: AgileX PiPER ×2 (마스터/슬레이브), 펌웨어 V1.7-4
+        - CAN: USB-CAN 동글 (gs_usb) ×2
+        - 카메라: 3인칭 1대, 손목 1대
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 설치 / 캘리브레이션 단계
+      description: 다른 사람이 그대로 따라 할 수 있게 순서대로 적어 주세요. 명령어 포함.
+      placeholder: |
+        1. `sudo ip link set can0 type can bitrate 1000000 && sudo ip link set can0 up`
+        2. ...
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 체크리스트
+      options:
+        - label: 전원 / 비상 정지 방법 확인
+        - label: "장치 경로 고정 (예: /dev/v4l/by-path, CAN 이름)"
+        - label: 연결 점검 스크립트 통과
+        - label: 캘리브레이션 결과 저장 위치 기록
+        - label: 설정 파일 변경 내용 커밋
+        - label: 안전 주의 사항 문서화
+  - type: textarea
+    id: problems
+    attributes:
+      label: 문제점 / 주의 사항
+      description: 겪은 문제와 해결 방법, 아직 해결되지 않은 것
+  - type: dropdown
+    id: area
+    attributes:
+      label: 영역
+      multiple: true
+      options:
+        - robot-arm
+        - vision
+        - vlm
+        - 3dgs
+        - 기타

@@ -1,0 +1,46 @@
+name: 📝 블로그 글
+description: 연구실 블로그(cau-gail.github.io) 글을 제안·계획합니다.
+title: "[Blog] "
+labels: ["type:blog"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: 주제
+      placeholder: "예: PiPER 마스터-슬레이브 데이터 수집 파이프라인 구축기"
+    validations:
+      required: true
+  - type: dropdown
+    id: audience
+    attributes:
+      label: 대상 독자
+      multiple: true
+      options:
+        - 연구실 내부 (신입생 온보딩)
+        - 같은 분야 연구자
+        - 일반 개발자
+        - 일반 대중
+    validations:
+      required: true
+  - type: textarea
+    id: outline
+    attributes:
+      label: 개요
+      description: 목차나 핵심 내용을 bullet 로 적어 주세요.
+      placeholder: |
+        1. 배경
+        2. 구성
+        3. 겪은 문제와 해결
+        4. 결과
+    validations:
+      required: true
+  - type: textarea
+    id: related
+    attributes:
+      label: 관련 레포 / 이슈
+      description: "예: CAU-GAIL/repo#12, 논문 링크"
+  - type: input
+    id: due
+    attributes:
+      label: 목표 게시일
+      placeholder: "YYYY-MM-DD"
