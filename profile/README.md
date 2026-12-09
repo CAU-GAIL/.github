@@ -14,13 +14,29 @@ from **3D scene representation** and **vision-language models** to **real-world 
 | **Robot AI** | Vision-Language-Action (VLA) models, teleoperation data collection, imitation learning |
 | **3D Representation Learning** | 3D Gaussian Splatting, 3D scene reconstruction, novel-view synthesis |
 
-## 📄 Selected Publications (2026)
+## 📄 Selected Publications
+
+**🤖 Robot Learning · Vision-Language-Action (VLA)**
+- *ReShoot: Generative Visual Domain Randomization of Recorded Robot Demonstrations for Visuomotor Policy Learning* (2026) — [arXiv:2609.19661](https://arxiv.org/abs/2609.19661)
+- *Recovering Aggressively Pruned Vision-Language-Action Models with Offline Hidden-State Distillation* (2026) — [arXiv:2609.19579](https://arxiv.org/abs/2609.19579)
+- *CoTinyVLA: Chain-of-Thought Distillation for a Sub-Billion-Parameter Vision-Language-Action Model* (2026) — [arXiv:2607.25487](https://arxiv.org/abs/2607.25487)
+
+**🧊 3D Representation · Gaussian Splatting · NeRF**
+- *FastWild-GS: Minutes-Scale In-the-Wild Gaussian Splatting* (2026) — [arXiv:2611.13808](https://arxiv.org/abs/2611.13808)
+- *LinearMask-GS: Stable-Mask Importance Pruning for Compact 3D Gaussian Splatting* (2026) — [arXiv:2609.10095](https://arxiv.org/abs/2609.10095)
+- *Volumetric Plane-based Rendering: A Novel Approach for Internal View Synthesis in 3D Gaussian Splatting* — CVPR 2026 Workshop (3D4S)
+- *ZIGNeRF: Zero-shot 3D Scene Representation with Invertible Generative Neural Radiance Fields* — WACV 2024 · [arXiv:2306.02741](https://arxiv.org/abs/2306.02741)
+- *Class-Continuous Conditional Generative Neural Radiance Field* — BMVC 2023 · [arXiv:2301.00950](https://arxiv.org/abs/2301.00950)
+
+**👁️ Vision-Language Models (VLM)**
+- *Seeing Like a Shopper: Validating Vision-Language Models as Synthetic Consumers* (2026) — [arXiv:2611.09977](https://arxiv.org/abs/2611.09977)
+
+**🧠 Understanding Deep Networks**
 - *Consensus vs. Controversy: Mapping the Decision Space Where Architectures Diverge* — **CVPR 2026 (Highlight)**
 - *When Do Models Actually Decide? Mapping the Layer-Wise Decision Timeline in Pretrained Neural Networks* — **CVPR 2026 (Highlight)**
 - *Beyond Output-Level Correction: Tracing Positional Bias to Early-Layer Commitment in Transformer Multiple-Choice Evaluation* — **EMNLP 2026**
-- *Volumetric Plane-based Rendering: A Novel Approach for Internal View Synthesis in 3D Gaussian Splatting* — CVPR 2026 Workshop (3D4S)
 
-Full list: [Publications](https://aicau.co.kr/?page_id=76)
+Full list: [Publications](https://aicau.co.kr/?page_id=76) · [Google Scholar](https://scholar.google.com/citations?user=QNtOrigAAAAJ)
 
 ## 👤 Principal Investigator
 **Prof. Minhyeok Lee** — Assistant Professor, School of Electrical & Electronics Engineering /
