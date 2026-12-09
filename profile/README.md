@@ -33,7 +33,7 @@ from **3D scene representation** and **vision-language models** to **real-world 
   <tr>
     <td align="center" colspan="2">
       <img src="https://raw.githubusercontent.com/CAU-GAIL/.github/main/profile/images/ai-expo2026.jpg" alt="GAIL at AI Expo 2026" width="60%"><br>
-      <sub><b>2026.05</b> · AI Expo Korea 2026</sub>
+      <sub><b>2026.05</b> · AI Expo 2026 visit</sub>
     </td>
   </tr>
 </table>
