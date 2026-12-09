@@ -1,16 +1,42 @@
-# GAIL Lab @ Chung-Ang University
+# GAIL @ CAU — Generative Artificial Intelligence Lab
 
-Welcome to the GitHub organization of **GAIL Lab** at Chung-Ang University (중앙대학교).
-We study **3D scene representation**, **vision-language models**, and how to bring them to **real-world robots**.
+**GAIL** (Generative Artificial Intelligence Lab) is a research group in the
+**School of Electrical & Electronics Engineering**, **Chung-Ang University**, Seoul, Korea.
 
-## Research Areas
-- **3D Gaussian Splatting** — fast, high-fidelity 3D scene reconstruction and novel-view rendering
-- **Vision-Language Models (VLM)** — multimodal understanding of images and language, and Vision-Language-Action (VLA) models
-- **Robotics** — teleoperation data collection, imitation learning, and real-robot manipulation experiments
+We study novel deep learning models and architectures across **visual, linguistic, and embodied** domains:
+from **3D scene representation** and **vision-language models** to **real-world robot learning**.
 
-## Links
-- 📝 Blog: https://cau-gail.github.io
+## 🔬 Research Areas
+| Area | Topics |
+|---|---|
+| **Generative AI** | Diffusion Models, Large Language Models (LLM) |
+| **Vision-Language Models (VLM)** | Multimodal understanding of images and language |
+| **Robot AI** | Vision-Language-Action (VLA) models, teleoperation data collection, imitation learning |
+| **3D Representation Learning** | 3D Gaussian Splatting, 3D scene reconstruction, novel-view synthesis |
 
-## Contributing
-- Issue / PR templates and labels are shared across all repositories in this organization.
-- See [CONTRIBUTING.md](https://github.com/CAU-GAIL/.github/blob/main/CONTRIBUTING.md) for branch, commit, and PR conventions.
+## 📄 Selected Publications (2026)
+- *Consensus vs. Controversy: Mapping the Decision Space Where Architectures Diverge* — **CVPR 2026 (Highlight)**
+- *When Do Models Actually Decide? Mapping the Layer-Wise Decision Timeline in Pretrained Neural Networks* — **CVPR 2026 (Highlight)**
+- *Beyond Output-Level Correction: Tracing Positional Bias to Early-Layer Commitment in Transformer Multiple-Choice Evaluation* — **EMNLP 2026**
+- *Volumetric Plane-based Rendering: A Novel Approach for Internal View Synthesis in 3D Gaussian Splatting* — CVPR 2026 Workshop (3D4S)
+
+Full list: [Publications](https://aicau.co.kr/?page_id=76)
+
+## 👤 Principal Investigator
+**Prof. Minhyeok Lee** — Assistant Professor, School of Electrical & Electronics Engineering /
+Department of Intelligent Semiconductor Engineering, Chung-Ang University
+· [Google Scholar](https://scholar.google.com/citations?user=QNtOrigAAAAJ)
+
+## 🔗 Links
+- 🏠 Lab website: https://aicau.co.kr
+- 📝 Tech blog: https://cau-gail.github.io
+- 📍 Bobst Hall (Bldg. 207), Chung-Ang University, 84 Heukseok-ro, Dongjak-gu, Seoul, Korea
+
+## 📢 We're Recruiting!
+We are looking for graduate students, undergraduate interns, and collaborators interested in
+generative modeling, LLMs, multimodal learning, embodied AI, and 3D representation.
+Please contact Prof. Minhyeok Lee via the [lab website](https://aicau.co.kr/?page_id=78).
+
+## 🤝 Contributing
+Issue / PR templates and labels are shared across all repositories in this organization.
+See [CONTRIBUTING.md](https://github.com/CAU-GAIL/.github/blob/main/CONTRIBUTING.md) for branch, commit, and PR conventions.
