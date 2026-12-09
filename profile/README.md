@@ -11,34 +11,34 @@ We study novel deep learning models and architectures across **visual, linguisti
 from **3D scene representation** and **vision-language models** to **real-world robot learning**.
 
 ## 🔬 Research Areas
+| Area | Topics |
+|---|---|
+| **Generative AI** | Diffusion Models, Large Language Models (LLM) |
+| **Vision-Language Models (VLM)** | Multimodal understanding of images and language |
+| **Robot AI** | Vision-Language-Action (VLA) models, teleoperation data collection, imitation learning |
+| **3D Representation Learning** | 3D Gaussian Splatting, 3D scene reconstruction, novel-view synthesis |
+
+## 📸 Lab News
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/CAU-GAIL/.github/main/profile/images/generative-ai.jpg" alt="Generative AI" width="100%"><br>
-      <b>Generative AI</b><br>
-      <sub>Diffusion Models · Large Language Models (LLM)</sub>
+      <img src="https://raw.githubusercontent.com/CAU-GAIL/.github/main/profile/images/cvpr2026-group.jpg" alt="GAIL at CVPR 2026" width="100%"><br>
+      <sub><b>2026.06</b> · CVPR 2026</sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/CAU-GAIL/.github/main/profile/images/vlm.jpg" alt="Vision-Language Models (VLM)" width="100%"><br>
-      <b>Vision-Language Models (VLM)</b><br>
-      <sub>Multimodal understanding of images and language</sub>
+      <img src="https://raw.githubusercontent.com/CAU-GAIL/.github/main/profile/images/cvpr2026-highlight-poster.jpg" alt="CVPR 2026 Highlight poster" width="100%"><br>
+      <sub><b>2026.06</b> · CVPR 2026 Highlight poster session</sub>
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/CAU-GAIL/.github/main/profile/images/robot-vla.jpg" alt="Robot AI · Vision-Language-Action (VLA)" width="100%"><br>
-      <b>Robot AI · Vision-Language-Action (VLA)</b><br>
-      <sub>Teleoperation data collection · imitation learning · manipulation</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/CAU-GAIL/.github/main/profile/images/3d-representation.jpg" alt="3D Representation Learning" width="100%"><br>
-      <b>3D Representation Learning</b><br>
-      <sub>3D Gaussian Splatting · NeRF · novel-view synthesis</sub>
+    <td align="center" colspan="2">
+      <img src="https://raw.githubusercontent.com/CAU-GAIL/.github/main/profile/images/ai-expo2026.jpg" alt="GAIL at AI Expo 2026" width="60%"><br>
+      <sub><b>2026.05</b> · AI Expo Korea 2026</sub>
     </td>
   </tr>
 </table>
 
-<sub>Figures: <a href="https://aicau.co.kr">aicau.co.kr</a></sub>
+<sub>More news: <a href="https://aicau.co.kr/?page_id=79">aicau.co.kr/news</a></sub>
 
 ## 📄 Selected Publications
 
